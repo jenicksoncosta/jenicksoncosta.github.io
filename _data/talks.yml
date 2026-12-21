@@ -3,9 +3,9 @@
 # Optional: location, date (free text, e.g. "11 December"), type (invited or contributed;
 #           anything other than invited is listed as contributed), url, slides, video
 
-- title: Designing Resilient Tropical Restoration Forests
-  event: Marcus Wallenberg Prize (MWP) 
+- title: "Designing Resilient Tropical Restoration Forests"
+  event: "Marcus Wallenberg Prize (MWP)"
   year: 2026
-  date: 22 October
+  date: "22 October"
   type: invited
-  video: https://www.youtube.com/watch?v=yeOEGaGFSMg
+  video: "https://www.youtube.com/watch?v=yeOEGaGFSMg"
