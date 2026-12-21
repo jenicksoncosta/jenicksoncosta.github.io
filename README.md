@@ -8,7 +8,7 @@
   <strong>A beautiful, production-ready Jekyll website for academics and research groups.</strong><br>
   Use the template. Fill in your info. Publish.
 </p>
-
+ 
 <p align="center">
   <a href="https://github.com/sbryngelson/academic-website-template/actions/workflows/deploy.yml"><img src="https://github.com/sbryngelson/academic-website-template/actions/workflows/deploy.yml/badge.svg" alt="Build and Deploy"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
