@@ -2,10 +2,11 @@
 # Basic info (name, photo, links) now lives in _config.yml.
 # Delete this file if you only need the basics.
 
-# EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "(2026) Ph.D. in Forest Resources, University of São Paulo (ESALQ/USP)"
+    - "(2021) M.Sc. in Silviculture and Forest Genetics, Unesp"
+    - "(2020) B.Sc. in Forest Engineering, UFERSA"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "(2026) Ph.D. Forest Resources, Esalq/USP"
+    - "(2023) M.Sc. Silviculture & Forest Genetics, Unesp"
+    - "(2021) B.Sc. Forest Engineering, UFERSA"

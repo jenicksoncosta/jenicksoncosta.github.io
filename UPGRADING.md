@@ -41,9 +41,9 @@ Basic PI info (name, photo, email, links) now lives in `_config.yml`. The `pi.ym
 
 ```yaml
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
+    - "(2026) Ph.D. Forest Resources, University of São Paulo"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
+    - "(2026) Ph.D. Forest Resources, University of São Paulo"
 ```
 
 ## 3. Organize Images (Optional)
