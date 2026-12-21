@@ -8,12 +8,12 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Parton Model</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Forest Ecophysiology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Plant Water Relations</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Xylem Hydraulics</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Drought Responses</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Ecosystem Multifunctionality</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Tropical Forest Restoration</a>
 </div>
 
 I am a forest ecophysiologist and ecologist pursuing a Ph.D. in Forest Resources at the University of São Paulo (ESALQ/USP), with a 12-month visiting research fellowship at CIRAD in Montpellier, France. My work investigates plant water relations, xylem hydraulics, drought responses, and how tree diversity and functional traits shape ecosystem multifunctionality in tropical forest restoration. I combine field experiments, multi-site data syntheses, and quantitative modeling in R
