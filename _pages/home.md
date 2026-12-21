@@ -25,7 +25,7 @@ I am a forest ecophysiologist and ecologist pursuing a Ph.D. in Forest Resources
 
 <div class="banner-frame" markdown="0">
 <img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-<div class="banner-caption">Forest multifunctionality: A review. Costa J.R.S., <em>Drivers of forest multifunctionality. Curr. For. Rep.</em> (2026)</div>
+<div class="banner-caption">Drivers of global forest multifunctionality. Costa J.R.S., <em>Forest Ecosystem Multifunctionality: A Systematic Review of Measures and Drivers. Curr. For. Rep.</em> (2026)</div>
 </div>
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
