@@ -25,7 +25,7 @@ Forest ecophysiology and functional ecology investigate how trees respond to dro
 
 <div class="banner-frame" markdown="0">
 <img src="{{ '/images/banner.webp' | relative_url }}" alt="Drivers of global forest multifunctionality" loading="lazy">
-<div class="banner-caption">Drivers of global forest multifunctionality. Costa, J. R. S., "Forest Ecosystem Multifunctionality: A Systematic Review of Measures and Drivers." <em>Curr. For. Rep.</em> (2026).</div>
+<div class="banner-caption">Drivers of global forest multifunctionality. Costa, J. R. S. et al., "Forest Ecosystem Multifunctionality: A Systematic Review of Measures and Drivers." <em>Curr. For. Rep.</em> (2026).</div>
 </div>
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
