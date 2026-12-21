@@ -53,10 +53,10 @@ nav_pages:
   - name: about
   - name: publications
   - name: talks
-  - name: research
-  - name: software
-  - name: team
-  - name: blog 
+  #- name: research
+  #- name: software
+  #- name: team
+  #- name: blog 
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)
