@@ -1,22 +1,25 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
-title: "Professor of Physics"
-institution: "California Institute of Technology"
-email: richard@university.edu
+name: "Jenickson Costa"
+title: "Ph.D. Candidate in Forest Resources"
+institution: "University of São Paulo"
+email: jenickson.costa@usp.br
+tags: Forest Ecophysiology · Plant Water Relations
+ · Xylem Hydraulics · Drought Responses· Ecosystem Multifunctionality · Tropical Forest Restoration
+Bio: "I am a forest ecophysiologist and ecologist pursuing a Ph.D. in Forest Resources at the University of São Paulo (ESALQ/USP), with a 12-month visiting research fellowship at CIRAD in Montpellier, France. My work investigates plant water relations, xylem hydraulics, drought responses, and how tree diversity and functional traits shape ecosystem multifunctionality in tropical forest restoration. I combine field experiments, multi-site data syntheses, and quantitative modeling in R"
 photo: headshot.jpg  # place your photo in images/
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
-  researchgate: "https://www.researchgate.net/"
-  orcid: ""
-  twitter: ""
-  linkedin: ""
+  google_scholar: "https://scholar.google.com/citations?user=XPhD7DcAAAAJ&hl=pt-BR"
+  github: "https://github.com/jenicksoncosta"
+  researchgate: "https://www.researchgate.net/profile/Jenickson-Costa?ev=hdr_xprf"
+  orcid: "https://orcid.org/0000-0002-2321-6926"
+  twitter: "https://x.com/JenicksonCosta"
+  linkedin: "https://www.linkedin.com/in/jenicksoncosta/"
   cv: ""  # e.g., "papers/cv.pdf"
 
 # ============================================================
@@ -25,7 +28,7 @@ links:
 accent_color: "#1a7a6d"      # theme color; light and dark variants are derived automatically
 dark_mode: true              # set to false to disable dark mode entirely
 math: false                  # true loads MathJax on every page; or add `math: true` to individual pages
-description: "Academic webpage of Dr. Richard Feynman"
+description: "Academic webpage of Mr. Jenickson Costa"
 
 # When deploying with the included GitHub Actions workflow these are filled
 # in automatically from your Pages settings (user site, project site, or
@@ -53,8 +56,7 @@ nav_pages:
   - name: research
   - name: software
   - name: team
-  - name: teaching
-  - name: blog
+  - name: blog 
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)
@@ -62,8 +64,8 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
+  last_name: Costa
+  first_name: ["J. R. S.", "J."]
   style: citesty
   locale: en
   source: /assets/
